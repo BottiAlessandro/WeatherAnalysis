@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Env / logs
+*.log
+.env
+.venv/
+venv/
+.python-version
+
+# Results (generated)
+results/**
+!results/.gitkeep
+
+# Downloads (optional generated data)
+data/downloads/**
+!data/downloads/download_data.py
+!data/downloads/.gitkeep

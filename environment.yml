@@ -1,0 +1,38 @@
+name: capstone
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  #Python
+  - python=3.12
+  - pip
+
+  #Core
+  - numpy<2
+  - pandas
+  - scipy
+
+  #Data fetch/I/O
+  - requests
+  - openpyxl
+
+  #Machine Learning
+  - scikit-learn=1.4.2
+
+  #Statistics/Time series
+  - statsmodels
+
+  #Visualization
+  - matplotlib
+  - seaborn
+  - plotly
+
+  #Notebook kernel support
+  - ipykernel
+
+  #Pip packages
+  - pip:
+      - pmdarima==2.0.4
+      - kagglehub
